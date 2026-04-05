@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador Elétrico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⚡ Simulador Elétrico</h1>
+
+    <h2>Lei de Ohm</h2>
+    <input type="number" id="tensao" placeholder="Tensão (V)">
+    <input type="number" id="corrente" placeholder="Corrente (A)">
+    <input type="number" id="resistencia" placeholder="Resistência (Ω)">
+    
+    <button onclick="calcularOhm()">Calcular</button>
+
+    <p id="resultadoOhm"></p>
+
+    <h2>Potência</h2>
+    <input type="number" id="potTensao" placeholder="Tensão (V)">
+    <input type="number" id="potCorrente" placeholder="Corrente (A)">
+    
+    <button onclick="calcularPotencia()">Calcular Potência</button>
+
+    <p id="resultadoPotencia"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
